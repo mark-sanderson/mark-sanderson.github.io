@@ -39,6 +39,7 @@ PhD Completed
 28. Dr. Hiruni Kegalle
 29. Dr. Marwah Alaofi
 30. Dr. Yueqing Xuan
+31. Dr. Nuha Abu Onq
 
 Current PhD Students
 --------------------
@@ -47,7 +48,6 @@ Current PhD Students
 * Madhurima Khirbat
 * Nadisha Madhushanie
 * Khoi Vo Nguyen
-* Nuha Abu Onq
 * Raja Piyush
 * A Fathima Sharfana
 
